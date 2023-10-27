@@ -6,3 +6,6 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  01   | What should be the size of the machine | The size of the machine should be 2cubic/meter | Constraint |
 |  02   | Should the machine be user friendly | Yes,the machine should be user friendly | Objective |
 |  03   | Should the machine give the time alert to the user after dispensing the medicine | Yes, time alert should be given | Function |
+|  04   | What should be the cost of the machine | The cost of the machine should be within 5000/- | Constraint |
+|  05   | Whether the machine should be portable | Yes, the machine should be portable | Objective |
+|  06   | What is the main feature of the machine | Machine should store the tablet as well as syrup and dispense it | Function |
