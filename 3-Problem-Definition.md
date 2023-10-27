@@ -21,3 +21,7 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |Sl no | Observations from survey | Requirements |
 | ---- | -------------------------| ------------ |
 |  01  | Cost | The machine should be built with minimum budget |
+|  02  | Size of the machine | It should be small in size and occupy less space |
+|  03  | Features of the machine | The machine should be automatic , child safety and user friendly |
+|  04  | Storage capacity of the machine | It should around 50 tablets and 500ml of syrup |
+|  05  | Weight of the machine | It should be light in weight and portable |
