@@ -15,4 +15,5 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  10   | Should the machine be automatic or semiautomatic | It should be automatic | Objective |
 |  11   | Should the machine be child safety | Yes , the machine should be child safety | Objective |
 |  12   | What should be the colour of the machine | The colour of the machine should be black or brown | Constraint |
-|  13   |
+|  13   | Should the machine dispense the tablet and syrup in the separate container | Yes , they should be dispensed separately | Function |
+|  14   | How much amount of tablet and syrup the machine should store | It should around 50 tablets and 500ml of syrup | Constarint |
