@@ -1,6 +1,6 @@
  # Need Statement
 With complex medication schedule and busy life schedule of the humans leads to the irregular intake of the medicines or taking wrong medicines at the wrong time which create complications in the health of the person who needs to take it intime . Hence there is a need to design a medicine dispensing device which helps the to take the medicine as prescribed by the doctors and also to maintain their good health .
-# 1.1 Questions and Answers
+# 3.1 Questions and Answers
 | Sl no | Questions | Answer | Objective /Function / Constraint |
 | ----- | --------- | ------ | -------------------------------- |
 |  01   | What should be the size of the machine | The size of the machine should be 2cubic/meter | Constraint |
@@ -17,7 +17,7 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  12   | What should be the colour of the machine | The colour of the machine should be black or brown | Constraint |
 |  13   | Should the machine dispense the tablet and syrup in the separate container | Yes , they should be dispensed separately | Function |
 |  14   | How much amount of tablet and syrup the machine should store | It should around 50 tablets and 500ml of syrup | Constarint |
-# 1.2 Basic Survey and Requirements
+# 3.2 Basic Survey and Requirements
 |Sl no | Observations from survey | Requirements |
 | ---- | -------------------------| ------------ |
 |  01  | Cost | The machine should be built with minimum budget |
@@ -25,3 +25,4 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  03  | Features of the machine | The machine should be automatic , child safety and user friendly |
 |  04  | Storage capacity of the machine | It should around 50 tablets and 500ml of syrup |
 |  05  | Weight of the machine | It should be light in weight and portable |
+
