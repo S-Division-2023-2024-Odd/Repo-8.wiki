@@ -34,7 +34,17 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  04   | The machine should be automatic |
 |  05   | The machine should be child safety |
 # Problem Definition Version 1.1
-Design a automatic medicine dispenser machine which should dispense medicine hygienically ,should be user friendly and child safety and it should be portable .
-
+Design a automatic medicine dispensing machine which should dispense medicine hygienically ,should be user friendly and child safety and it should be portable .
+# 3.4 Identify Constraints 
+| Sl no | Constraints |
+|------ | ----------- |
+|  01   | The size of the machine should be 2 cubic/meter |
+|  02   | The cost of the machine should be within 5000/- |
+|  03   | The weight of the machine should be less than 3 kgs |
+|  04   | The colour of the machine should be black or browm |
+|  05   | It should store around 50 tablets and 500ml ml of syrup | 
+# Problem Definition Version 1.2
+Design a automatic medicine dispensing machine which should dispense medicine hygienically , should be user friendly and child safety and it should be portable . Machine must not exceed the size of 2 cubic/meter ,should be able to store around 50 tablets and 500ml of syrup where the budget should not exceed Rs. 5000 , the weight should be less than 3kgs and the colour should be black or brown .
+ 
 
 
