@@ -33,5 +33,8 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  03   | The machine should be hygienic |
 |  04   | The machine should be automatic |
 |  05   | The machine should be child safety |
+# Problem Definition Version 1.1
+Design a automatic medicine dispenser machine which should dispense medicine hygienically ,should be user friendly and child safety and it should be portable .
+
 
 
