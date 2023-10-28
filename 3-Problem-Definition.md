@@ -25,4 +25,13 @@ With complex medication schedule and busy life schedule of the humans leads to t
 |  03  | Features of the machine | The machine should be automatic , child safety and user friendly |
 |  04  | Storage capacity of the machine | It should around 50 tablets and 500ml of syrup |
 |  05  | Weight of the machine | It should be light in weight and portable |
+# 3.3 Identifying Client's Objectives 
+| Sl no | Objectives |
+| ----- | ---------- |
+|  01   | The machine should be user friendly |
+|  02   | The machine should be portable |
+|  03   | The machine should be hygienic |
+|  04   | The machine should be automatic |
+|  05   | The machine should be child safety |
+
 
