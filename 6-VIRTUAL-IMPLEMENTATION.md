@@ -31,5 +31,10 @@
 *  The Geneva mechanism in a medicine dispenser works like a stepping mechanism. It has a rotating disc with intermittent slots that control the release of medicine. 
 * Each slot corresponds to a specific dose. Resources needed include a motor, the Geneva wheel, and the medicine compartments attached to the wheel. The motor turns the wheel, aligning slots with dispensing points, allowing precise medicine release.
 
+|MECHANISM|REFERENCE LINK|
+|---|----|
+|GENEVA WHEEL MECHANISM|https://youtu.be/5y9Xn2oqSG4|
+
+
 # 6.6 3D MODEL
  
