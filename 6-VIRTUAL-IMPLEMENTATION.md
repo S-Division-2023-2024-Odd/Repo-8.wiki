@@ -22,7 +22,14 @@
 |13|LED LIGHTS|
 |14|ACRYLIC SHEETS|
 
-# 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+# 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS:
+* A Geneva mechanism can be a clever choice for a medicine dispenser.
+* The intermittent motion it provides can help with controlled dispensing.
+*  You'd need a motor to drive the Geneva wheel, and sensors for precise positioning. Consider a microcontroller for logic and timing. 
+* As for resources, reliable motors, sturdy materials for the dispenser, and accurate sensors are crucial. Testing and refining will be key to 
+ ensure precise medicine dispensing.
+*  The Geneva mechanism in a medicine dispenser works like a stepping mechanism. It has a rotating disc with intermittent slots that control the release of medicine. 
+* Each slot corresponds to a specific dose. Resources needed include a motor, the Geneva wheel, and the medicine compartments attached to the wheel. The motor turns the wheel, aligning slots with dispensing points, allowing precise medicine release.
 
 # 6.6 3D MODEL
  
