@@ -1,6 +1,10 @@
 # 6.1 2D MODELLING
 
-# 6.2 CIRCUIT DIAGRAM
+# 6.2 CIRCUIT DIAGRAM:
+
+![WhatsApp Image 2023-11-10 at 19 27 29_bac848ac](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c5257e89-d351-4ee6-9de9-cf8a2f8ffbeb)
+
+
 
 # 6.3 FLOW CHART
 
