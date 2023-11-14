@@ -8,6 +8,12 @@
 
 # 6.3 FLOW CHART
 
+![FLOWCHART](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/c5e37e9d-f6ae-430b-a899-032f9a4435dd)
+
+
+
+
+
 # 6.4 BILLS OF MATERIAL(BOM):
 |SL.NO|BILLS OF MATERIAL|NAME OF CONSUMABLE|SPECIFICATIONS|QTY|FABRICATIONS PROCESS|
 |---|------|--|----|---|-----|
@@ -38,7 +44,7 @@
 ![](https://www.ameede.com/wp-content/uploads/2018/10/Geneva-Wheel-450x338.jpg)
 
 |MECHANISM|REFERENCE LINK|
-|---|----|
+|----------------------|----------------------------|
 |GENEVA WHEEL MECHANISM|https://youtu.be/5y9Xn2oqSG4|
 
 
