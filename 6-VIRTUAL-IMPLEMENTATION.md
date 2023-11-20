@@ -14,7 +14,27 @@ assets/147420374/add324fe-bad6-45c0-b1de-cdc2c4fd88a6)
 
 # 6.2 CIRCUIT DIAGRAM:
 
-![WhatsApp Image 2023-11-10 at 19 27 29_bac848ac](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c5257e89-d351-4ee6-9de9-cf8a2f8ffbeb)
+## 1.INPUT UNIT:
+
+![Screenshot 2023-11-20 205035](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/78e143e4-a8ae-44aa-bd68-491394ffcd5e)
+
+
+## 2. INDICATION UNIT:
+
+
+![Screenshot 2023-11-20 210005](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/8742b089-33b6-4928-a411-f41756a6c4a3)
+
+
+## 3.DISPENSING UNIT:
+
+![Screenshot 2023-11-20 205256](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/ee578db4-e3e5-438f-ad6e-bf4272249764)
+
+
+
+ ## 4.COMBINED UNIT:
+
+![Screenshot 2023-11-20 210430](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/42673f48-fac9-4b46-bd0d-6d51c488c150)
+
 
 
 
