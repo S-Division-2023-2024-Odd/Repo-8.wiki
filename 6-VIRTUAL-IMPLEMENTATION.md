@@ -1,4 +1,16 @@
-# 6.1 2D MODELLING
+# 6.1 2D MODELLING:
+![WhatsApp Image 2023-11-20 at 18 32 16_932c0a6e](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/7b2cd6a8-1b88-45df-8c6e-ddc25de709e0)
+![WhatsApp Image 2023-11-20 at 19 18 40_16c36236](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/165f304f-61ad-4910-a88f-3a95944f9d9b)
+![WhatsApp Image 2023-11-20 at 19 34 45_d37621d0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/43f4eec2-6c70-4182-b07a-d7f726bf8326)
+![WhatsApp Image 2023-11-20 at 19 18 56_98efc22e](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/2717331c-5295-40a3-81b2-4b7a6ee46a36)
+![WhatsApp Image 2023-11-20 at 20 08 15_3b0be1dd](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/7fbaf041-ba7c-44aa-b744-4cee05c29d2c)
+
+
+![WhatsApp Image 2023-11-20 at 18 48 00_be892685](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/e04c8741-6d28-405c-b2fe-731d2e6c2181)
+/Repo-8/
+![WhatsApp Image 2023-11-20 at 19 30 58_6343908c](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/4f919804-1d42-46b7-a700-9babfc09fc27)
+assets/147420374/add324fe-bad6-45c0-b1de-cdc2c4fd88a6)
+
 
 # 6.2 CIRCUIT DIAGRAM:
 
