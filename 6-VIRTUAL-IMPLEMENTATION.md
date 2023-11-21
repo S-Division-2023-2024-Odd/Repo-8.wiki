@@ -86,10 +86,10 @@ assets/147420374/add324fe-bad6-45c0-b1de-cdc2c4fd88a6)
 
 # 6.6 3D MODEL:BASE OF GENEVA
 ![WhatsApp Image 2023-11-20 at 23 11 56_520f6933](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/148b06a5-3e98-43e1-9fa4-33cbbbd887f7)
-
+GENEVA WHEEL
 ![WhatsApp Image 2023-11-20 at 23 11 56_b61131fa](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/b0178935-82df-4a46-bd5a-40bf2f802cd1)
 
-
+FRONT VIEW
 ![WhatsApp Image 2023-11-20 at 23 11 57_0cb4a7a8](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/a7068d10-878d-48f7-9a39-6aac61c69527)
 
 
