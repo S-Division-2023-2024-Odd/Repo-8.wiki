@@ -9,9 +9,16 @@
 
 
 
-/Repo-8/
-![WhatsApp Image 2023-11-20 at 19 30 58_6343908c](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/4f919804-1d42-46b7-a700-9babfc09fc27)
-assets/147420374/add324fe-bad6-45c0-b1de-cdc2c4fd88a6)
+
+![WhatsApp Image 2023-11-20 at 19 30 58_6343908c](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/4f919804-1d42-46b7-a700-
+9babfc09fc27)
+
+
+
+![compartments](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/d24d9139-6906-4ea0-a32e-9ea640a13db7)
+
+
+
 
 
 # 6.2 CIRCUIT DIAGRAM:
@@ -91,7 +98,7 @@ assets/147420374/add324fe-bad6-45c0-b1de-cdc2c4fd88a6)
 
 ![WhatsApp Image 2023-11-20 at 23 11 56_b61131fa](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/b0178935-82df-4a46-bd5a-40bf2f802cd1)
 
-###side view
+### side view
 
 
 
