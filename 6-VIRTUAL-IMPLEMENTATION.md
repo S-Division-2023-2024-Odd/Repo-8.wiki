@@ -49,7 +49,25 @@
 
 # 6.3 FLOW CHART
 
-![FLOWCHART](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/c5e37e9d-f6ae-430b-a899-032f9a4435dd)
+### INPUT UNIT
+
+
+
+![INPUT UNIT](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/afde367b-ed04-4cc7-8aff-816e6100afed)
+
+
+### DISPENSING UNIT
+
+
+
+![DISPENSING UNIT](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/a49b68a2-5380-40d4-a794-fa2a0a34bc9b)
+
+
+
+### INDICATION UNIT
+
+
+![INDICATION UNIT](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/b557b69e-0917-4609-84b0-c20d1ef133f0)
 
 
 
