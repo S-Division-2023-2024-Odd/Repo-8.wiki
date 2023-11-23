@@ -1,22 +1,26 @@
 # 6.1 2D MODELLING:
 ![WhatsApp Image 2023-11-20 at 18 32 16_932c0a6e](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/7b2cd6a8-1b88-45df-8c6e-ddc25de709e0)
-![WhatsApp Image 2023-11-20 at 19 18 40_16c36236](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/165f304f-61ad-4910-a88f-3a95944f9d9b)
-![WhatsApp Image 2023-11-20 at 19 34 45_d37621d0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/43f4eec2-6c70-4182-b07a-d7f726bf8326)
-![WhatsApp Image 2023-11-20 at 19 18 56_98efc22e](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/2717331c-5295-40a3-81b2-4b7a6ee46a36)
-![WhatsApp Image 2023-11-20 at 20 08 15_3b0be1dd](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/7fbaf041-ba7c-44aa-b744-4cee05c29d2c)
-![geneva base](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/666dd026-db79-4118-bbee-3ab8051ea5cc)
 
 
 
 
+![WhatsApp Image 2023-11-23 at 23 10 36_85b9f54b](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/dc7d0ab9-df55-47b5-be68-7ab24b0ef9c1)
 
-![geneva whel](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/19e1a486-1d7b-4cfb-8d8b-6a842527ff4c)
+![WhatsApp Image 2023-11-23 at 23 10 36_03db5806](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/db798c23-78df-44e1-bf63-634716d16520)
 
+![WhatsApp Image 2023-11-23 at 23 10 37_16e9cb46](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/5c61a9ac-59d6-48ba-a066-bf5ded4b4113)
 
+![WhatsApp Image 2023-11-23 at 23 10 38_a21ca425](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/acfb89fa-b4b8-4201-9deb-f0f07209a3ab)
 
+![WhatsApp Image 2023-11-23 at 23 10 39_47b04d39](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/275b584a-fdea-4ec2-b413-22dbf90be9da)
 
-![compartments](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/d24d9139-6906-4ea0-a32e-9ea640a13db7)
+![WhatsApp Image 2023-11-23 at 23 10 39_4d647fb2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/42070e64-0951-4d55-ac5f-babe91c5b264)
 
+![WhatsApp Image 2023-11-23 at 23 10 40_d9778b16](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/b76948b2-1f4f-427c-be4d-2a081e5e83df)
+
+![WhatsApp Image 2023-11-23 at 23 10 40_167ab635](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/2c6a0cd5-eb47-4ade-ab81-0b92bd3cec31)
+
+![WhatsApp Image 2023-11-23 at 23 10 38_e0b0fb57](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/42da4a24-4496-447c-b3d7-d81bf4ca6475)
 
 
 
