@@ -161,3 +161,31 @@
 
 ### 
 ![Autodesk Inventor Professional 2024 11_25_2023 8_03_32 AM (2)](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147747578/308e6b7e-fa34-4ce6-b9eb-73a94e3eb5a0)
+
+
+
+![plate 2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/577b6ca7-d271-42a2-824e-3eeaebaf4021)
+
+
+![plate 1](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/fcfd90e5-5595-4312-a6cc-874b1f73b6ad)
+
+
+![geneva disc](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f02c439e-7757-40dc-8638-06f656a4817d)
+
+
+![geneva base](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f107a882-9759-47b4-9b08-994cb433d2ff)
+
+
+
+
+![geneva stand](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/153695f2-776d-4d24-b984-4895888c7e32)
+
+
+
+# ASSEMBLED
+![assemble 1](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/45a9e367-c97a-484c-8125-58533bb9bee2)
+
+
+
+![assemble2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/486a70f0-43b9-462d-9032-996b145b4b2a)
+
