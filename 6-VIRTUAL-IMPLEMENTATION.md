@@ -152,15 +152,8 @@
 
 
 
-
-![compartments](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/2b2c4331-c755-42f7-b836-e83e8271ad36)
-
-
 ### UPPER BASE
 ![Screenshot (4)](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147747578/b980bac3-c795-4782-a993-b8c96e895a92)
-
-### 
-![Autodesk Inventor Professional 2024 11_25_2023 8_03_32 AM (2)](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147747578/308e6b7e-fa34-4ce6-b9eb-73a94e3eb5a0)
 
 
 
@@ -176,16 +169,22 @@
 ![geneva base](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f107a882-9759-47b4-9b08-994cb433d2ff)
 
 
+![bolt washer nut asm](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/84d244db-74b0-479d-86e4-ca3b549efa0f)
 
 
-![geneva stand](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/153695f2-776d-4d24-b984-4895888c7e32)
+
+![WhatsApp Image 2023-11-27 at 06 25 19_32e45ce4](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/e6f69291-6d23-4fed-b334-bde2c6ea4115)
+
+
+
+
 
 
 
 # ASSEMBLED
-![assemble 1](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/45a9e367-c97a-484c-8125-58533bb9bee2)
+
+![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c325e3c5-fc01-4407-ad5c-aa61548ae7f3)
 
 
-
-![assemble2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/486a70f0-43b9-462d-9032-996b145b4b2a)
+![WhatsApp Image 2023-11-27 at 06 25 19_3d0ac833](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/9a34d8a2-f754-491f-a187-2ab5373cc36c)
 
