@@ -157,6 +157,11 @@
 
 ![plate 1](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/fcfd90e5-5595-4312-a6cc-874b1f73b6ad)
 
+### GENEVA RING(COMPARTMENTS)
+
+![WhatsApp Image 2023-11-27 at 20 22 32_24ce331f](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c412b624-fbd9-4d81-95b1-4448e20a660e)
+
+
 ### BASE RING
 
 ![geneva disc](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f02c439e-7757-40dc-8638-06f656a4817d)
@@ -169,12 +174,10 @@
 
 ![bolt washer nut asm](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/84d244db-74b0-479d-86e4-ca3b549efa0f)
 
-### GENEVA RING(COMPARTMENTS)
-
-![WhatsApp Image 2023-11-27 at 20 22 32_24ce331f](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c412b624-fbd9-4d81-95b1-4448e20a660e)
 
 
-### VIRTUALLY ASSEMBLED
+
+### VIRTUAL ASSEMBLE
 
 ![WhatsApp Image 2023-11-27 at 06 25 19_32e45ce4](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/e6f69291-6d23-4fed-b334-bde2c6ea4115)
 
