@@ -183,6 +183,11 @@
 
 # ASSEMBLED
 
+
+![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/99f826a4-a87e-444f-97a4-b6dc70ad7e11)
+
+
+
 ![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c325e3c5-fc01-4407-ad5c-aa61548ae7f3)
 
 
