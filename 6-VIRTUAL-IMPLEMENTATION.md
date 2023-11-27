@@ -126,52 +126,55 @@
 
 
 # 6.6 3D MODEL:
-![WhatsApp Image 2023-11-20 at 23 11 56_520f6933](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/148b06a5-3e98-43e1-9fa4-33cbbbd887f7)
+### RING
 
 ![WhatsApp Image 2023-11-20 at 23 11 56_b61131fa](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/b0178935-82df-4a46-bd5a-40bf2f802cd1)
 
-### side view
-
-
-
-
+### SIDE VIEW
 
  
 ![side view](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/3850cd18-9fb9-40d9-b1fe-89f4df3a0b61)
 
 
-### top view
+### TOP VIEW
 
 
 
 
 ![top view](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/71d35ad9-7a0b-4dce-a935-f1c323f52b56)
 
-### compartments
-
-
 
 
 ### UPPER BASE
+
 ![Screenshot (4)](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147747578/b980bac3-c795-4782-a993-b8c96e895a92)
 
-
+### PLATE
 
 ![plate 2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/577b6ca7-d271-42a2-824e-3eeaebaf4021)
 
+### BASE PLATE
 
 ![plate 1](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/fcfd90e5-5595-4312-a6cc-874b1f73b6ad)
 
+### BASE RING
 
 ![geneva disc](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f02c439e-7757-40dc-8638-06f656a4817d)
 
+### STEPPER HOLDER
 
 ![geneva base](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/f107a882-9759-47b4-9b08-994cb433d2ff)
 
+### NUT BOLT
 
 ![bolt washer nut asm](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/84d244db-74b0-479d-86e4-ca3b549efa0f)
 
+### GENEVA RING(COMPARTMENTS)
 
+![WhatsApp Image 2023-11-27 at 20 22 32_24ce331f](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c412b624-fbd9-4d81-95b1-4448e20a660e)
+
+
+### VIRTUALLY ASSEMBLED
 
 ![WhatsApp Image 2023-11-27 at 06 25 19_32e45ce4](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/e6f69291-6d23-4fed-b334-bde2c6ea4115)
 
@@ -186,10 +189,8 @@
 
 ![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/99f826a4-a87e-444f-97a4-b6dc70ad7e11)
 
+![WhatsApp Image 2023-11-27 at 20 44 35_52dcd299](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/12a8a4f0-dd13-4d23-b6ae-7e8b346a4ac8)
 
+![WhatsApp Image 2023-11-27 at 20 22 32_a2f7e077](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/54373cc2-80b6-442f-8250-074d7ea38abf)
 
-![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c325e3c5-fc01-4407-ad5c-aa61548ae7f3)
-
-
-![WhatsApp Image 2023-11-27 at 06 25 19_3d0ac833](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/9a34d8a2-f754-491f-a187-2ab5373cc36c)
 
