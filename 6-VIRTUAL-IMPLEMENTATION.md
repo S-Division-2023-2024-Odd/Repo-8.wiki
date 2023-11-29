@@ -143,18 +143,12 @@
 
 ![top view](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/71d35ad9-7a0b-4dce-a935-f1c323f52b56)
 
-### FRONT BASE PLATE
-
-
-
 
 ### UPPER BASE
 
 ![Screenshot (4)](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147747578/b980bac3-c795-4782-a993-b8c96e895a92)
 
-### PLATE
 
-![plate 2](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147500256/577b6ca7-d271-42a2-824e-3eeaebaf4021)
 
 ### BASE PLATE
 
@@ -163,6 +157,7 @@
 ### GENEVA RING(COMPARTMENTS)
 
 ![WhatsApp Image 2023-11-27 at 20 22 32_24ce331f](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c412b624-fbd9-4d81-95b1-4448e20a660e)
+
 
 
 ### BASE RING
