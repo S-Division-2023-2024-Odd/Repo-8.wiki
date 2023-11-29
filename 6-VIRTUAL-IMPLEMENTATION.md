@@ -130,6 +130,16 @@
 
 ![WhatsApp Image 2023-11-20 at 23 11 56_b61131fa](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/b0178935-82df-4a46-bd5a-40bf2f802cd1)
 
+### CURVED PLACER
+
+
+![Screenshot 2023-11-29 221744](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/7053fb0b-9fe6-411a-8fc6-869726b9143c)
+
+### FRONT BASE PLATE
+
+![Screenshot 2023-11-29 221803](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/50d08255-7a54-4e97-a9c8-3b064dc025ea)
+
+
 ### SIDE VIEW
 
  
