@@ -179,6 +179,9 @@
 
 ### VIRTUAL ASSEMBLE
 
+![WhatsApp Image 2023-11-29 at 21 56 41_15e07332](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/fd6cbf78-2c7b-4673-812e-02e54c49b21e)
+
+
 ![WhatsApp Image 2023-11-27 at 06 25 19_32e45ce4](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/e6f69291-6d23-4fed-b334-bde2c6ea4115)
 
 
@@ -192,8 +195,22 @@
 
 ![WhatsApp Image 2023-11-27 at 06 25 20_67fda4e0](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/99f826a4-a87e-444f-97a4-b6dc70ad7e11)
 
-![WhatsApp Image 2023-11-27 at 20 44 35_52dcd299](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/12a8a4f0-dd13-4d23-b6ae-7e8b346a4ac8)
+![WhatsApp Image 2023-11-29 at 21 56 39_ba59a2f7](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/3560ffe2-aaeb-4bad-9d4c-9b2ce8450711)
 
-![WhatsApp Image 2023-11-27 at 20 22 32_a2f7e077](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/54373cc2-80b6-442f-8250-074d7ea38abf)
+
+
+![WhatsApp Image 2023-11-29 at 21 56 38_e12c7650](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/49b198ee-8701-4994-8f07-45126f5fb8aa)
+
+![WhatsApp Image 2023-11-29 at 21 56 37_3c9f894f](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/74d61d2a-c79c-403b-b1ba-2c377273ae93)
+
+![WhatsApp Image 2023-11-29 at 21 56 41_048dba76](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/6ee10d7a-a90a-4650-bbf1-2267080c49d5)
+
+![WhatsApp Image 2023-11-29 at 21 56 40_8ce04e86](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/c260d07f-44db-473b-9b77-492efbed8c3c)
+
+![WhatsApp Image 2023-11-29 at 21 56 39_3e4d4cdc](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/9c127010-2fb8-45d5-9ef5-3512568ce5ad)
+
+![WhatsApp Image 2023-11-29 at 21 56 41_048dba76](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/d0445658-c8cd-43c1-a4a9-8cde37f84a7a)
+
+
 
 
