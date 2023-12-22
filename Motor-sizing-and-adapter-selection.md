@@ -28,4 +28,16 @@ Force in kg=13.411/9.81
 ### Multiply by factor of safety 1.5=6.835*1.5
                                     =10.2525kg-cm
 ### Therefore the required DC motor is 10rpm
-  
+# Adapter selection.
+| Devices | Operating voltage | Required current |
+|---------|-------------------| ---------------- |
+| DC motor|5V| 100mA |
+| Arduino mega 2560|5V| 100mA |
+| Keyapad | 5V | 100mA|
+| LCD I2C | 5V | 100mA |
+|IR Sensor | 5V | 100mA |
+| Servo motor | 5V | 100mA |
+### Total current=500mA
+### Factor of safety=1.2
+### Total current with factor of safety=600mA
+### Therefore the required adapter is 5V with 600mA specification.
