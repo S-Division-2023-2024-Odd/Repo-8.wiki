@@ -17,14 +17,14 @@ Density of acrylic sheet =1.185g/cm^3
 mass=density*volume
     =1.185*10^-3*2309.6739
     =2736.963*10^-3kg
-### Force=mui*mass*accelration due to gravity
+### Force=mui×mass×accelration due to gravity
          =0.5* 2736.963*10^-3*9.8
          =13.411N
 Force in kg=13.411/9.81
            =1.367kg-cm
 ### Torque =Force*r
            =1.367*5
-           =6.835Nm
+           =6.835N-cm
 ### Multiply by factor of safety 1.5=6.835*1.5
                                     =10.2525kg-cm
 ### Therefore the required DC motor is 10rpm
