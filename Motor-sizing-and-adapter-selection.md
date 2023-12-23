@@ -31,13 +31,18 @@ Force in kg=13.411/9.81
 # Adapter selection.
 | Devices | Operating voltage | Required current |
 |---------|-------------------| ---------------- |
-| DC motor|5V| 100mA |
+| DC motor|12V| 300mA |
 | Arduino mega 2560|5V| 100mA |
-| Keyapad | 5V | 100mA|
-| LCD I2C | 5V | 100mA |
-|IR Sensor | 5V | 100mA |
-| Servo motor | 5V | 100mA |
-### Total current=500mA
+| Keypad | 5V | 100mA|
+| LCD I2C | 5V | 26mA |
+|IR Sensor | 5V | 40mA |
+| Servo motor | 5V | 700mA |
+| Double channel relay | 5V | 80mA |
 ### Factor of safety=1.2
-### Total current with factor of safety=600mA
-### Therefore the required adapter is 5V with 600mA specification.
+### Total current for 12V adapter = 300mA
+### Total current for 5V adapter = 1046mA
+### Total current for 12V adapter with factor of safety=300*1.2
+                                                       =360mA
+### Total current for 5V adapter with factor of safety= 1046*1.2
+                                                      =1255.2mA
+### Therefore the required adapter is 5V with 1255.2mA and 12V with360mA specification.
