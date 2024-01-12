@@ -24,9 +24,9 @@ Force in kg=13.411/9.81
            =1.367kg-cm
 ### Torque =Force*r
            =1.367*5
-           =6.835N-cm
+           =6.835kg-cm
 ### Multiply by factor of safety 1.5=6.835*1.5
-                                    =10.2525 N-cm
+                                    =10.2525 kg-cm
 ### Therefore the required DC motor is 10rpm
 # Adapter selection.
 | Devices | Operating voltage | Required current |
