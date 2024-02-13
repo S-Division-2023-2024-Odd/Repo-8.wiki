@@ -38,12 +38,6 @@
 ![Screenshot 2023-11-20 210005](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/8742b089-33b6-4928-a411-f41756a6c4a3)
 
 
-## 3.DISPENSING UNIT:
-
-![Screenshot 2023-11-20 205256](https://github.com/S-Division-2023-2024-Odd/Repo-8/assets/147420374/ee578db4-e3e5-438f-ad6e-bf4272249764)
-
-
-
 
  ## 4.COMBINED UNIT:
 
